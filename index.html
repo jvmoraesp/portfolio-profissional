@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>João Victor | Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="shortcut icon" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Canvas de ondas -->
+  <canvas id="waveCanvas"></canvas>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-logo">JV<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Início</a></li>
+      <li><a href="inspirations.html">Inspirações</a></li>
+      <li><a href="recife.html">Recife</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+
+      <!-- Avatar com foto real -->
+      <div class="hero-avatar">
+        <div class="avatar-ring">
+          <img
+            src="assets/profile.png"
+            alt="Foto de João Victor Moraes Pimentel"
+            class="avatar-photo"
+            onerror="this.style.display='none'; document.querySelector('.avatar-fallback').style.display='flex';"
+          />
+          <!-- Fallback caso a imagem não carregue -->
+          <div class="avatar-fallback">JV</div>
+        </div>
+      </div>
+
+      <div class="hero-text">
+        <p class="hero-greeting">Olá, eu sou</p>
+        <h1 class="hero-name">João Victor <br/><span>Moraes Pimentel</span></h1>
+        <p class="hero-role">
+          <span class="typing" id="typingText"></span><span class="cursor">|</span>
+        </p>
+        <p class="hero-bio">
+          Estudante de <strong>Ciência da Computação</strong> na <strong>CESAR School</strong>, em Recife-PE.
+          Apaixonado por tecnologia, desenvolvimento e soluções criativas.
+          Tenho conhecimento em <strong>Python</strong> e nível de inglês <strong>intermediário</strong>.
+        </p>
+        <div class="hero-btns">
+          <a href="https://github.com/jvmoraesp" target="_blank" class="btn btn-primary">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-moraes-pimentel-177b573ab" target="_blank" class="btn btn-outline">
+            <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section class="section" id="sobre">
+    <div class="container">
+      <h2 class="section-title">Sobre Mim</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="about-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Formação</h3>
+          <p>Cursando Ciência da Computação na <strong>CESAR School</strong>, uma das mais inovadoras instituições de tecnologia do Brasil.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon"><i class="fas fa-code"></i></div>
+          <h3>Programação</h3>
+          <p>Conhecimento em <strong>Python</strong>, com interesse crescente em desenvolvimento web e criação de soluções digitais.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon"><i class="fas fa-language"></i></div>
+          <h3>Idiomas</h3>
+          <p>Português nativo e inglês em nível <strong>intermediário</strong>, com capacidade de leitura técnica e comunicação.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <h3>Localização</h3>
+          <p>Baseado em <strong>Recife, PE</strong> — cidade vibrante, culturalmente rica e polo crescente de tecnologia no Nordeste.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title">Habilidades</h2>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <div class="skill-header">
+            <i class="fab fa-python"></i>
+            <span>Python</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <i class="fab fa-html5"></i>
+            <span>HTML & CSS</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <i class="fas fa-terminal"></i>
+            <span>Lógica de Programação</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <i class="fab fa-git-alt"></i>
+            <span>Git & GitHub</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <i class="fas fa-globe"></i>
+            <span>Inglês Técnico</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="section" id="contato">
+    <div class="container">
+      <h2 class="section-title">Contato</h2>
+      <div class="contact-wrapper">
+        <p class="contact-sub">Quer trocar uma ideia ou colaborar em algum projeto? Me encontre nas redes:</p>
+        <div class="contact-links">
+          <a href="https://github.com/jvmoraesp" target="_blank" class="contact-card">
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+            <small>github.com/jvmoraesp</small>
+          </a>
+          <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-moraes-pimentel-177b573ab" target="_blank" class="contact-card">
+            <i class="fab fa-linkedin"></i>
+            <span>LinkedIn</span>
+            <small>João Victor Moraes Pimentel</small>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Desenvolvido por <strong>João Victor Moraes Pimentel</strong> &mdash; Recife, 2026</p>
+  </footer>
+
+  <script src="js/waves.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
